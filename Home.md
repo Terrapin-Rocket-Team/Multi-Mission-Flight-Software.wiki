@@ -10,7 +10,7 @@ Welcome to the Multi-Mission Flight Software Wiki! This repository aims to estab
 2. [Using Multi-Mission Flight Software Framework](https://github.com/Terrapin-Rocket-Team/Multi-Mission-Flight-Software/wiki/Using-Multi%E2%80%90Mission-Flight-Software-Framework)
 * Creating State
 * Creating Sensors
-3. [Updating Library]
+3. [Updating Multi-Mission Flight Software Library](https://github.com/Terrapin-Rocket-Team/Multi-Mission-Flight-Software/wiki/Updating-Multi%E2%80%90Mission-Flight-Software-Library)
 * Version Control
 * Add Sensor Type
 * Add Specific Sensor
