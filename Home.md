@@ -1,12 +1,13 @@
-# Multi-Mission Flight Software wiki!
+# Multi-Mission Flight Software Wiki
 
-## Mission
+## Introduction
+Welcome to the Multi-Mission Flight Software Wiki! This repository aims to establish a standardized codebase for the Terrapin Rocket Team, enabling seamless adaptation to various missions. Our library follows object-oriented principles and prioritizes simplicity in implementation. The primary concept behind our code is to abstract specific sensors, such as Barometers, IMUs, and GPS modules, into sensor types. This approach enhances code readability and maintainability, allowing users to effortlessly switch between different sensors without altering underlying implementation code.
 
 ## Chapters
 1. Getting Started
 * Downloading Library
 * Including into Script
-2. Creating a Script
+2. Using Multi-Mission Flight Software Framework
 * Creating State
 * Creating Sensors
 3. Updating Library
