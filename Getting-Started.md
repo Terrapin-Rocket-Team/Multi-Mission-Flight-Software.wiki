@@ -19,7 +19,7 @@
 ## Including in a Script
 1. Use the line "#include <Multi_Mission_Flight_Software.h>" at the top of any .ino files you wish to use the library in
 
-## Libraries to Install
+### Libraries to Install
 1. Adafruit BMP280 Library
 1. Adafruit BusIO
 1. SparkFun u-blox GNSS Arduino Library
