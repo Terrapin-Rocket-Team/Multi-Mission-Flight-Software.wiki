@@ -18,3 +18,6 @@
 
 ## Including in a Script
 1. Use the line "#include <Multi_Mission_Flight_Software.h>" at the top of any .ino files you wish to use the library in
+
+## Installing Libraries
+1. Adafruit BMP280 Library
